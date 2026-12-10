@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "p_act": 0.1,
+  "alpha": 0.3,
+  "p_grad": 0.1,
+  "beta": 0.5,
+  "p_weight": 0.02,
+  "gamma": 0.5,
+  "k_frac": 0.1,
+  "ema": 0.99,
+  "noise": 0.01,
+  "mix_active": 0.5,
+  "mode": "combo",
+  "seed": 0,
+  "policy": []
+}
